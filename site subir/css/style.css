@@ -1,0 +1,163 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: "Times New Roman", serif;
+  font-size: 14px;
+  color: black;
+  background-color: lightsalmon;
+}
+
+/* HEADER */
+.topo {
+  border-bottom: 1px solid black;
+  padding: 15px;
+}
+
+.menu-horizontal {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-horizontal a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* CONTEÚDO */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+.box {
+  border: 1px solid #000000;
+  padding: 20px;
+  flex-grow: 1;
+  flex-basis: calc(50%-10px);
+  box-sizing: border-box;
+  margin: 25px 0;
+}
+
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 1px solid black;
+  padding: 20px;
+  width: 420px;
+  text-decoration: none;
+  color: black;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 15px 0;
+}
+
+
+.navegacao-paginas {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 20px;
+}
+
+.btn-nav {
+  border: 1px solid black;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+}
+
+
+.rodape {
+  border-top: 1px solid black;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+
+@media (max-width: 1024px) {
+  .menu-horizontal {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .navegacao-paginas {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  main .conteiner-de-box{
+    flex-direction: column !important;
+  }
+  main .conteiner-de-box .box {
+    flex-basis: 100% !important;
+    width: 100% !important;
+  }
+  }
+}
+/*conteiner de box*/
+.conteiner-de-box {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+@media (max-width: 480px) {
+    .conteiner-de-box {
+        flex-direction: column;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+    }
+    .box {
+        flex-basis: 100%;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+main .conteiner-de-box {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 20px !important;
+    width: 100% !important;
+    margin: 30px auto !important;
+    justify-content: center !important;
+}
+
+main .conteiner-de-box .box {
+    flex-basis: calc(50% - 10px) !important; 
+    flex-grow: 1 !important;
+    flex-shrink: 0 !important;
+    margin: 25px 0 !important; 
+    box-sizing: border-box !important; 
+    border: 1px solid #ccc !important;
+    padding: 20px !important;
+}
